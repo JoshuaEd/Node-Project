@@ -3,15 +3,26 @@
   "version": "1.0.0",
   "description": "",
   "main": "app.js",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshuaEd/Node-Project.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JoshuaEd/Node-Project/issues"
+  },
+  "homepage": "https://github.com/JoshuaEd/Node-Project#readme",
   "dependencies": {
-    "bootstrap": "^5.3.9",
     "lodash": "^4.18.1"
   }
 }
